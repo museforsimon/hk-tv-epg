@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <tv generator-info-name="tv-schedule-2026-12-19_25">
   <channel id="tvb-jade">
     <display-name lang="zh">翡翠台</display-name>
@@ -11,19 +11,19 @@
   <channel id="hoy77">
     <display-name lang="zh">HOY 77</display-name>
     <display-name lang="en">HOY TV</display-name>
-  </channel>
+  <display-name lang="zh">HOY77</display-name><display-name lang="zh">HOY77台</display-name></channel>
   <channel id="rthk31">
     <display-name lang="zh">港台電視31</display-name>
     <display-name lang="en">RTHK TV 31</display-name>
-  </channel>
+  <display-name lang="zh">RTHK31</display-name></channel>
   <channel id="tvb-news">
     <display-name lang="zh">無綫新聞台</display-name>
     <display-name lang="en">TVB News Channel</display-name>
-  </channel>
+  <display-name lang="zh">無線新聞台</display-name></channel>
   <channel id="now-news">
     <display-name lang="zh">Now新聞台</display-name>
     <display-name lang="en">Now News</display-name>
-  </channel>
+  <display-name lang="zh">NOW新聞台</display-name><display-name lang="zh">NOW332新聞台</display-name></channel>
   <channel id="now-baogu">
     <display-name lang="zh">Now爆谷台</display-name>
     <display-name lang="en">Now Baogu</display-name>
@@ -45,7 +45,7 @@
   <channel id="now-epl-621">
     <display-name lang="zh">Now Sports 英超1台（CH621）</display-name>
     <display-name lang="en">CH621</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 英超1台</display-name></channel>
   <channel id="now-epl-622">
     <display-name lang="zh">Now Sports 英超2台（CH622）</display-name>
     <display-name lang="en">CH622</display-name>
@@ -89,39 +89,39 @@
   <channel id="now-sports-630">
     <display-name lang="zh">Now Sports 精選（CH630）</display-name>
     <display-name lang="en">CH630</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 精選</display-name></channel>
   <channel id="now-sports-631">
     <display-name lang="zh">Now Sports 1（CH631）</display-name>
     <display-name lang="en">CH631</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 1</display-name></channel>
   <channel id="now-sports-632">
     <display-name lang="zh">Now Sports 2（CH632）</display-name>
     <display-name lang="en">CH632</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 2</display-name></channel>
   <channel id="now-sports-633">
     <display-name lang="zh">Now Sports 3（CH633）</display-name>
     <display-name lang="en">CH633</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 3</display-name></channel>
   <channel id="now-sports-634">
     <display-name lang="zh">Now Sports 4（CH634）</display-name>
     <display-name lang="en">CH634</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 4</display-name></channel>
   <channel id="now-sports-635">
     <display-name lang="zh">Now Sports 5（CH635）</display-name>
     <display-name lang="en">CH635</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 5</display-name></channel>
   <channel id="now-sports-636">
     <display-name lang="zh">Now Sports 6（CH636）</display-name>
     <display-name lang="en">CH636</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 6</display-name></channel>
   <channel id="now-sports-637">
     <display-name lang="zh">Now Sports 7（CH637）</display-name>
     <display-name lang="en">CH637</display-name>
-  </channel>
+  <display-name lang="zh">Now Sports 7</display-name></channel>
   <channel id="now-sports-641">
     <display-name lang="zh">Now Sports 641（CH641）</display-name>
     <display-name lang="en">CH641</display-name>
-  </channel>
+  <display-name lang="zh">Now641 NBA</display-name><display-name lang="zh">Now Sports 641</display-name></channel>
   <channel id="now-sports-647">
     <display-name lang="zh">Now Sports 647（CH647）</display-name>
     <display-name lang="en">CH647</display-name>
