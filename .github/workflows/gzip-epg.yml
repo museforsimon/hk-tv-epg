@@ -1,0 +1,31 @@
+name: Gzip EPG
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "epg.xml"
+      - ".github/workflows/gzip-epg.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compress epg.xml
+        run: gzip -9 -c epg.xml > epg.xml.gz
+      - name: Commit epg.xml.gz if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add epg.xml.gz
+          if git diff --cached --quiet; then
+            echo "epg.xml.gz unchanged"
+          else
+            git commit -m "Update epg.xml.gz"
+            git push
+          fi
