@@ -1,0 +1,23 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/museforsimon/hk-tv-epg/main/epg.xml.gz"
+#EXTINF:-1 tvg-id="rthk31" tvg-name="港台電視31" group-title="香港",港台電視31
+https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+#EXTINF:-1 tvg-id="rthk32" tvg-name="港台電視32" group-title="香港",港台電視32
+https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
+#EXTINF:-1 tvg-id="hoy-76" tvg-name="HOY 76" group-title="香港",HOY 76
+https://hoytv-live-stream.hoy.tv/ch76/index.m3u8
+#EXTINF:-1 tvg-id="hoy77" tvg-name="HOY 77" group-title="香港",HOY 77
+https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
+#EXTINF:-1 tvg-id="hoy78" tvg-name="HOY 78" group-title="香港",HOY 78
+https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
+#EXTINF:-1 tvg-id="cgtn-english" tvg-name="CGTN英語頻道" group-title="新聞",CGTN英語頻道
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 tvg-id="dw-english" tvg-name="DW" group-title="新聞",DW English
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+#EXTINF:-1 tvg-id="france-24" tvg-name="France 24" group-title="新聞",France 24 English
+https://static.france24.com/live/F24_EN_HI_HLS/live_web.m3u8
+#EXTINF:-1 tvg-id="nhk-world-japan" tvg-name="NHK World-Japan" group-title="國際",NHK World-Japan
+https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
+#EXTINF:-1 tvg-id="al-jazeera-english" tvg-name="半島電視台英語頻道" group-title="新聞",Al Jazeera English
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="sky-news" tvg-name="Sky News" group-title="新聞",Sky News
+https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/17501/sde-fast-skynews/master.m3u8
