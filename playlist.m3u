@@ -449,13 +449,12 @@ https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=NOWR
 https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CONC
 
 
-
 #EXTM3U url-tvg="https://iptv.yang-1989.xyz/epg.xml.gz, https://epg.946985.filegear-sg.me/t.xml.gz" catchup-time="" catchup-type="timeshift"
 
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK31.png" group-title="", 港台電視31hls
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK31.png" group-title="香港", 港台電視31hls
 #https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 
-#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK31.png" group-title="", 港台電視31
+#EXTINF:-1 tvg-id="RTHKTV31.hk" tvg-name="RTHK31" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK31.png" group-title="香港", 港台電視31
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -463,10 +462,10 @@ https://mpd.rust-2099.cv/jump?url=https://www.mpd.cc.cd/mytv265.php?id=CONC
 #KODIPROP:inputstream.adaptive.license_key=bba574b22adb328fad3e0496157d4568:85c32f42f52c3fb9cc5a8ef54088b4e9
 https://rthktv31-vos-live.akamaized.net/Content/DASH/Live/channel(rthk_ch31)/master.mpd
 
-#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK32.png" group-title="", 港台電視32hls
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK32.png" group-title="香港", 港台電視32hls
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 
-#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK32.png" group-title="", 港台電視32
+#EXTINF:-1 tvg-id="RTHKTV32.hk" tvg-name="RTHK32" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/RTHK32.png" group-title="香港", 港台電視32
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -474,22 +473,23 @@ https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 #KODIPROP:inputstream.adaptive.license_key=451d2f5521f03118ab0b08fff91b7bce:c1997f65812cdf0c0651991c6c5a8c5b
 #https://rthktv32-vos-live.akamaized.net/Content/DASH/Live/channel(rthk_ch32)/master.mpd
 
-#EXTINF:-1 tvg-id="76" tvg-name="HOY 國際財經台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV76.webp" group-title="", HOY 國際財經台
+#EXTINF:-1 tvg-id="76" tvg-name="HOY 國際財經台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV76.webp" group-title="香港", HOY 國際財經台
 https://hoytv-live-stream.hoy.tv/ch76/index-fhd.m3u8
 
-#EXTINF:-1 tvg-id="HOYTV.hk" tvg-name="HOY TV" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV77.webp" group-title="", HOY TV
+#EXTINF:-1 tvg-id="HOYTV.hk" tvg-name="HOY TV" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV77.webp" group-title="香港", HOY TV
 https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 
-#EXTINF:-1 tvg-id="78" tvg-name="HOY 資訊台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV78.webp" group-title="", HOY 資訊台
+#EXTINF:-1 tvg-id="78" tvg-name="HOY 資訊台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/HoyTV78.webp" group-title="香港", HOY 資訊台
 https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 
-#EXTINF:-1 tvg-id="332" tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/Now新聞台.png" group-title="", Now新聞台
+#EXTINF:-1 tvg-id="332" tvg-name="Now新聞台" tvg-logo="https://raw.githubusercontent.com/yifai/IPTV/main/logo/Now新聞台.png" group-title="香港", Now新聞台
 #KODIPROP:inputstreamaddon=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 ####EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; AndroidTV Build/2025; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_key=16d63126f3ca3718a2edbb4a891e779b:61f618b600449b03225ac29306861ed0
 https://pccw-live-cdn-01.akamaized.net/Content/DASH_VOS3/Live/channel(VOS_CH332N)/manifest.mpd
+
 
 
 #EXTM3U url-tvg="https://bit.ly/pondan-epg"
